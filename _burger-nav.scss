@@ -1,0 +1,194 @@
+.burger-nav {
+    border-top: 1px solid #444D56;
+    position: fixed;
+    width: 100%;
+    top: 80px;
+    left: 0;
+    height: calc(100vh - 80px);
+    padding: 180px 249px 0;
+    background: $color-blue-charcoa;
+
+    
+        @include vp-1023 {
+            top: 60px;
+            padding: 80px 74px 0;
+            
+        }
+
+        @include vp-767 {
+            padding: 40px 20px 0;
+        }
+
+    &__wrapper {
+        display: block;
+
+    }
+
+    &__inner {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 90px;
+
+        
+        @include vp-1023 {
+            gap: 80px 60px;
+        }
+
+        @include vp-767 {
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+    }
+
+    &__menu-inner {
+        padding: 0;
+        margin: 0;
+
+        
+        @include vp-1023 {
+            max-width: 280px;
+        }
+
+        &:nth-child(2) {
+            grid-row: 2 / 3;
+        }
+    }
+
+    &__list {
+        padding: 0;
+        margin: 0;
+        list-style-type: none;
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+
+        &--big {
+            .burger-nav__text {
+                font-weight: 300;
+                font-size: 24px;
+                line-height: 28px;
+                letter-spacing: 0.02em;
+
+                
+            }
+            
+        @include vp-1023 {
+            .burger-nav__text {
+            font-size: 20px;
+            line-height: 24px;
+            }
+        }
+        @include vp-767 {
+            .burger-nav__text {
+            font-size: 16px;
+            line-height: 20px;
+            }
+        }
+
+        }
+
+        
+        @include vp-1023 {
+            gap: 35px;
+        }
+
+        @include vp-767 {
+            gap: 20px;
+        }
+    }
+
+    &__text {
+        letter-spacing: 0em;
+        font-size: 18px;
+        line-height: 26px;
+        color: $color-white-50;
+        margin: 0px;
+
+        &:hover, :focus-visible {
+            color: $color-ecru-white;
+        }
+
+        
+        @include vp-1023 {
+            font-size: 14px;
+            line-height: 20px;
+        }
+        
+    }
+
+    &__head {
+        margin: 0 0 40px;
+        font-weight: 300;
+        font-size: 24px;
+        line-height: 28px;
+        letter-spacing: 0.02em;
+        color: $color-white-50;
+
+        &:hover, :focus-visible {
+            color: $color-white;
+        }
+
+        @include vp-1023 {
+            font-size: 20px;
+            line-height: 24px;
+            margin-bottom: 35px;
+        }
+
+        @include vp-767 {
+            font-size: 16px;
+            line-height: 20px;
+            margin-bottom: 20px;
+        }
+    }
+
+    &__social {
+        list-style-type: none;
+        position: fixed;
+        top: 196px;
+        right: 50px;
+        display: flex;
+        flex-direction: column;
+        gap: 60px;
+
+        &:hover, :focus-visible {
+            color: $color-ecru-white;
+
+        }
+
+        @include vp-1023 {
+            right: 20px;
+            top: 161px;
+            gap: 50px;
+        }
+
+        @include vp-767 {
+            top: 156px;
+        }
+    }
+
+
+    &__next {
+        background: transparent;
+        border: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+
+    &__next-text {
+        font-weight: 300;
+        font-size: 16px;
+        line-height: 20px;
+        letter-spacing: 0.02em;
+        text-transform: uppercase;
+        color: $color-white;
+        display: block;
+
+        @include vp-767 {
+            display: flex;
+        }
+        
+    }
+}

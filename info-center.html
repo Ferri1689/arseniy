@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="scss/style.css">
+  <title>Информационный центр - Sminex - ИНТЕКО</title>
+</head>
+
+<body>
+<header class="header ">
+  <div class="container">
+    <div class="header__content">
+      <div class="header__left-col">
+
+        <button class="header__menu-close">
+          <svg class="header__menu-icon-close" width="40" height="40" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-close"></use>
+          </svg>
+        </button>
+        <button class="header__menu" type="button" aria-label="Переключатель меню">
+          <svg class="header__menu-icon" width="60" height="23" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-menu"></use>
+          </svg>
+        </button>
+        <a class="header__logo-link" href="#" aria-label="Переход на главную страницу">
+          <svg class="header__logo" width="114" height="26" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-header-logo"></use>
+          </svg>
+        </a>
+      </div>
+      <span class="header__page">Информационный центр</span>
+      <div class="header__right-col">
+        <a class="header__link" href="#">Выбрать недвижимость</a>
+        <a class="header__phone" href="tel:+74951851408" aria-label="Позвонить в компанию">
+          <span class="header__phone-text">+7 495 185 14 08</span>
+          <svg class="header__phone-icon" width="24" height="24" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-phone"></use>
+          </svg>
+        </a>
+      </div>
+       
+      <!-- ! Бургерное меню -->
+      <div class="header__nav burger-nav">
+        <div class="burger-nav__wrapper">
+          <div class="burger-nav__inner">
+            <div class="burger-nav__menu-inner">
+              <ul class="burger-nav__list burger-nav__list--big">
+                <li class="burger-nav__li">
+                  <a class="burger-nav__text" href="#">FINE DEVELOPMENT</a>
+                </li>
+                <li class="burger-nav__li">
+                  <a class="burger-nav__text" href="#">ОТ ПРОЕКТА К РЕАЛЬНОСТИ</a>
+                </li>
+                <li class="burger-nav__li">
+                  <a class="burger-nav__text" href="#">ПОРТФОЛИО</a>
+                </li>
+                <li class="burger-nav__li">
+                  <a class="burger-nav__text" href="#">СЛУЖБА КОМФОРТА</a>
+                </li>
+              </ul>
+            </div>
+            <div class="burger-nav__menu-inner">
+              <h3 class="burger-nav__head">СКОРО В ПРОДАЖЕ</h3>
+              <ul class="burger-nav__list">
+                <li class="burger-nav__li">
+                  <a class="burger-nav__text" href="#">Фрунзенская набережная</a>
+                </li>
+              </ul>
+            </div>
+            <div class="burger-nav__menu-inner">
+              <ul class="burger-nav__list">
+                <li class="burger-nav__li">
+                  <a class="burger-nav__text" href="#">Работодатель № 1</a>
+                </li>
+                <li class="burger-nav__li">
+                  <a class="burger-nav__text" href="#">Информационный центр</a>
+                </li>
+                <li class="burger-nav__li">
+                  <a class="burger-nav__text" href="#">Кабинет брокера</a>
+                </li>
+                <li class="burger-nav__li">
+                  <a class="burger-nav__text" href="#">Тендеры и сотрудничество</a>
+                </li>
+                <li class="burger-nav__li">
+                  <a class="burger-nav__text" href="#">Контакты</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <ul class="burger-nav__social social-list">
+            <li class="social-list__item">
+            <svg class="social-list__icon" width="20" height="20" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-whatsapp"></use>
+          </svg>
+            </li>
+            <li class="social-list__item">
+              <svg class="social-list__icon" width="22" height="18" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-tg"></use>
+          </svg>
+            </li>
+            <li class="social-list__item">
+              <svg class="social-list__icon" width="24" height="14" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-vk"></use>
+          </svg>
+            </li>
+            <li class="social-list__item">
+              <svg class="social-list___icon" width="22" height="16" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-youtube"></use>
+          </svg>
+            </li>
+            <li class="social-list__item">
+              <svg class="social-list__icon" width="20" height="20" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-dzen"></use>
+          </svg>
+            </li>
+            <li class="social-list__item">
+              <svg class="social-list__icon" width="20" height="20" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-hh"></use>
+          </svg>
+            </li>
+          </ul>
+
+          <button class="burger-nav__next">
+            <span class="burger-nav__next-text">выбрать недвижимость</span>
+            <svg class="burger-nav__icon" width="40" height="40" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-next"></use>
+          </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</header>
+<main>
+  <h1 class="visually-hidden">Информационный центр</h1>
+
+  <section class="main-nav">
+    <div class="container">
+      <div class="main-nav__wrapper">
+      <ul class="main-nav__list">
+        <li class="main-nav__item">
+          <button class="main-nav__button btn main-nav__button--active">Все</button>
+        </li>
+        <li class="main-nav__item">
+          <button class="main-nav__button btn">Sminex</button>
+        </li>
+        <li class="main-nav__item">
+          <button class="main-nav__button btn">Малая Ордынка 19</button>
+        </li>
+        <li class="main-nav__item">
+          <button class="main-nav__button btn">Ильинка 3/8
+            
+          </button>
+        </li>
+        <li class="main-nav__item">
+          <button class="main-nav__button btn">Городская усадьба</button>
+        </li>
+        <li class="main-nav__item">
+          <button class="main-nav__button btn">Врубеля 4</button>
+        </li>
+        <li class="main-nav__item">
+          <button class="main-nav__button btn">Фрунзенская набережная</button>
+        </li>
+        <li class="main-nav__item">
+          <button class="main-nav__button btn">Достижение</button>
+        </li>
+        <li class="main-nav__item">
+          <button class="main-nav__button btn">Тишинский бульвар</button>
+        </li>
+        <li class="main-nav__item">
+          <button class="main-nav__button btn">Вестердам</button>
+        </li>
+        <li class="main-nav__item">
+          <button class="main-nav__button btn">Лаврушинский</button>
+        </li>
+        <li class="main-nav__item">
+          <button class="main-nav__button btn">Обыденский № 1</button>
+        </li>
+        <li class="main-nav__item">
+          <button class="main-nav__button btn">West Garden</button>
+        </li>
+        <li class="main-nav__item">
+          <button class="main-nav__button btn">Чистые пруды</button>
+        </li>
+        <li class="main-nav__item">
+          <button class="main-nav__button btn">LIFE TIME</button>
+        </li>
+        <li class="main-nav__item">
+          <button class="main-nav__button btn">TWIST</button>
+        </li>
+        <li class="main-nav__item">
+          <button class="main-nav__button btn main-nav__button--all">Все проекты</button>
+        </li>
+      </ul>
+      <div class="main-nav__choose choose">
+        <button class="choose__button  button-list">
+
+          <svg class="choose__icon choose__icon--list" width="24" height="14" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-list"></use>
+          </svg>
+          <span class="choose__button-text">Списком</span>
+        </button>
+        <button class="choose__button button-grid choose__button--active">
+          <svg class="choose__icon choose__icon--grid" width="24" height="24" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-grid"></use>
+          </svg>
+          <span class="choose__button-text">Плиткой</span>
+        </button>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="news">
+    <div class="container">
+      <ul class="news__list news__list--grid">
+
+        <li class="news__item">
+          <div class="news__card news-card news-card--grid">
+            <div class="news-card__inner">
+
+              <picture>
+
+                <source media="(max-width: 767px)" srcset="images/news/img-1-list-mobile.jpg 1x">
+
+              <img class="news-card__image" src="images/news/img-1-list.jpg" alt="входная группа дома">
+
+              </picture>
+              <div class="news-card__subinner">
+                <h2 class="news-card__title">Sminex приступил к&nbsp;фасадным работам в&nbsp;клубном доме &laquo;Чистые Пруды&raquo;</h2>
+                <div class="news-card__wrap">
+                  <span class="news-card__date">12 апреля 2024</span>
+                  <button class="btn news-card__button">Чистые пруды</button>
+                </div>
+              </div>
+            </div>
+            <p class="news-card__text">Девелопер реставрирует кирпичную кладку наружных стен здания, построенного в&nbsp;1915 году по&nbsp;проекту архитектора Отто фон Дессина. Завершить фасадные работы планируется в&nbsp;декабре этого года. Клубный дом &laquo;Чистые Пруды&raquo; расположен в&nbsp;глубине тихого Потаповского переулка, в&nbsp;50&nbsp;метрах от&nbsp;знаменитого одноимённого пруда. Sminex проводит бережную реконструкцию здания, чтобы сохранить его изысканную ...</p>
+          </div>
+        </li>
+
+
+        <li class="news__item">
+          <div class="news__card news-card news-card--grid">
+            <div class="news-card__inner">
+              <img class="news-card__image" src="images/news/img-2-list.jpg" alt="">
+              <div class="news-card__subinner">
+                <h2 class="news-card__title">&laquo;Дзен&raquo;. Главные места и&nbsp;секреты Чистых прудов</h2>
+                <div class="news-card__wrap">
+                  <span class="news-card__date">8 апреля 2024</span>
+                  <button class="btn news-card__button">Чистые пруды</button>
+                </div>
+              </div>
+            </div>
+            <p class="news-card__text">Чистые пруды хранят дух исконной Москвы и&nbsp;при этом обладают всеми преимуществами мегаполиса. Здесь есть свои тайны, знаковые места и&nbsp;современные пентхаусы.<br> &bull; Как Чистые пруды стали чистыми и&nbsp;при чём тут британцы?<br>&bull; Что Булгаков переместил с&nbsp;Чистых прудов на&nbsp;Патриаршие в&nbsp;романе &laquo;Мастер и&nbsp;Маргарита&raquo;?<br>&bull; Как доходный дом начала&nbsp;ХХ века получил новое содержание и&nbsp;стал клубным? ...</p>
+          </div>
+        </li>
+
+
+        <li class="news__item">
+          <div class="news__card news-card news-card--grid">
+            <div class="news-card__inner">
+              <img  class="news-card__image" src="images/news/img-3-list.jpg" alt="">
+              <div class="news-card__subinner">
+                <h2 class="news-card__title">Высокий спрос привёл к&nbsp;росту цен на&nbsp;элитную недвижимость Остоженки</h2>
+                <div class="news-card__wrap">
+                  <span class="news-card__date">4 апреля 2024</span>
+                  </div>
+              </div>
+            </div>
+            <p class="news-card__text">В&nbsp;2023 году объем предложения элитных квартир в&nbsp;районе Остоженки составил 29,9&nbsp;тыс.&nbsp;кв.&nbsp;м, а&nbsp;к&nbsp;концу&nbsp;I квартала 2024-го он&nbsp;уменьшился до&nbsp;26,8&nbsp;кв.&nbsp;м. Сейчас здесь продаются четыре строящихся дома. На&nbsp;фоне уменьшения предложения средняя стоимость&nbsp;кв.&nbsp;м&nbsp;в&nbsp;них за&nbsp;прошедший год увеличилась на&nbsp;23%&nbsp;&mdash; с&nbsp;2,5 до&nbsp;3,1 млн рублей. Самые дорогие лоты&nbsp;&mdash; пентхаусы&nbsp;&mdash; выросли в&nbsp;цене на&nbsp;16%, с&nbsp;4,3 до&nbsp;5&nbsp;млн рублей ...</p>
+          </div>
+        </li>
+
+
+        <li class="news__item">
+          <div class="news__card news-card news-card--grid">
+            <div class="news-card__inner">
+              <img class="news-card__image" src="images/news/img-4-list.jpg" alt="">
+              <div class="news-card__subinner">
+                <h2 class="news-card__title">Sminex создаёт самый близкий к&nbsp;Кремлю всесезонный двор-сад</h2>
+                <div class="news-card__wrap">
+                  <span class="news-card__date">4 апреля 2024</span>
+                  <button class="btn news-card__button">Ильинка 3/8</button>
+                </div>
+              </div>
+            </div>
+            <p class="news-card__text">В&nbsp;коллекции клубных особняков &laquo;Ильинка 3/8&raquo; благоустройство занимает 1700&nbsp;кв.&nbsp;м. Девелопер представил концепцию двора-сада, в&nbsp;которой гармонично соединяет исторические детали XIX века и&nbsp;современные технологии комфорта. В&nbsp;приватном пространстве жители наслаждаются цветущим круглый год садом&nbsp;&mdash; всего в&nbsp;ботанической коллекции больше 6600&nbsp;растений. Территория клубных особняков в&nbsp;160 метрах от&nbsp;Красной площади начинается ...</p>
+          </div>
+        </li>
+
+
+        <li class="news__item">
+          <div class="news__card news-card news-card--grid">
+            <div class="news-card__inner">
+              <img  class="news-card__image" src="images/news/img-5-list.jpg" alt="">
+              <div class="news-card__subinner">
+                <h2 class="news-card__title">Видео. Ювелирное воссоздание барельефов &laquo;Ильинки 3/8&raquo;</h2>
+                <div class="news-card__wrap">
+                  <span class="news-card__date">3 апреля 2024</span>
+                  <button class="btn news-card__button">Ильинка 3/8</button>
+                </div>
+              </div>
+            </div>
+            <p class="news-card__text">Грифон, пардус, лев и&nbsp;птица Сирин&nbsp;&mdash; существа из&nbsp;славянской мифологии. Они символизируют величие, изящество, благородство и&nbsp;радость.Барельефы с&nbsp;этими волшебными созданиями охраняют покой и&nbsp;благополучие жителей &laquo;Ильинки 3/8&raquo;, создавая неповторимый облик клубных особняков в&nbsp;160 метрах от&nbsp;Красной площади. Об&nbsp;идее создания артефактов и&nbsp;её&nbsp;воплощении в&nbsp;камне руками иранских мастеров смотрите в&nbsp;новом видео ...</p>
+          </div>
+        </li>
+
+
+        <li class="news__item">
+          <div class="news__card news-card news-card--grid">
+            <div class="news-card__inner">
+              <img  class="news-card__image" src="images/news/img-6-list.jpg" alt="" width="340" height="220">
+              <div class="news-card__subinner">
+                <h2 class="news-card__title">РБК. Пять зданий с&nbsp;эффектной архитектурой, которые скоро построят в&nbsp;Москве</h2>
+                <div class="news-card__wrap">
+                  <span class="news-card__date">3 апреля 2024</span>
+                </div>
+              </div>
+            </div>
+            <p class="news-card__text">Редакция &laquo;РБК-Недвижимости&raquo; заглянула в&nbsp;будущее и&nbsp;выбрала пять новых архитектурных символов, которые скоро появятся в&nbsp;Москве.
+&bull; Технопарк со&nbsp;светопрозрачным фасадом в&nbsp;неофутуристичном стиле
+&bull; Бионические фасады с&nbsp;окнами, из&nbsp;которых открываются панорамы Кремля
+&bull; Музей в&nbsp;стиле необрутализма на&nbsp;территории монастыря
+&bull; Школа будущего как из&nbsp;произведений ...</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<script src="index.js"></script>
+</body>
+
+</html>

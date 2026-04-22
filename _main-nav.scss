@@ -1,0 +1,64 @@
+.main-nav {
+    margin-bottom: 20px;
+    padding-top: 40px;
+
+    @include vp-767 {
+        margin: 0;
+        padding: 16px 3px 0;
+            // border-bottom: 1px solid $color-iron;
+        }
+
+        &__wrapper {
+            @include vp-767 {
+            
+            padding-bottom: 18px;
+            // border-bottom: 1px solid $color-iron;
+            display: flex;
+            justify-content: space-between;
+            }
+        }
+
+    &__list {
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+    margin-bottom: 40px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+
+        @include vp-767 {
+            margin: 0;
+            gap: 10px;
+            gap: 0;
+        }
+    }
+
+    &__button {
+
+        &:hover, &:focus-visible {
+            background-color: $color-chrome-white;
+        }
+
+        // &:active {
+        //     background: $color-blue-charcoa;
+        //     color: $color-white;
+        // }
+
+        &--active {
+            background: $color-blue-charcoa;
+            color: $color-white;
+        }
+
+        @include vp-767 {
+            display: none;
+
+            &--all {
+                display: block;
+                font-size: 12px;
+                line-height: 16px;
+                width: 103px;
+            }
+        }
+    }
+}

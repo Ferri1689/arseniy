@@ -1,0 +1,59 @@
+.choose {
+    display: flex;
+    gap: 30px;
+
+    @include vp-767 {
+        gap: 20px;
+        align-items: center;
+    }
+
+    &__button {
+        background: transparent;
+        border: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        color: $color-mischka;
+
+        &--active {
+            color: $color-blue-charcoa;
+        }
+
+        &:hover, &:focus-visible &-text {
+            text-decoration: underline;
+        }
+
+        &:hover, &:focus-visible {
+            color: $color-blue-charcoa;
+        }
+    }
+
+    &__button-text {
+        font-size: 18px;
+        line-height: 26px;
+
+        @include vp-767 {
+            display: none;
+        }
+    }
+
+    &__icon--grid {
+
+        @include vp-767 {
+            width: 20px;
+            height: 20px;
+        }
+    }
+
+    &__icon-list {
+        @include vp-767 {
+            height: 12px;
+        }
+    }
+        
+    
+
+    
+}
